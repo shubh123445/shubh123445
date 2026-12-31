@@ -2,7 +2,7 @@
 
 **Java Backend Developer** · Bangalore, India
 
-[LinkedIn](https://www.linkedin.com/in/shubham-rawat-04221a211/) · [shubh123445@gmail.com](mailto:shubh123445@gmail.com) · [Request resume](mailto:shubh123445@gmail.com?subject=Resume%20request%20from%20GitHub) · [LeetCode](https://leetcode.com/u/shubh123445/)
+[LinkedIn](https://www.linkedin.com/in/shubham-rawat-04221a211/) · [shubh123445@gmail.com](mailto:shubh123445@gmail.com) · [Resume (PDF)](https://raw.githubusercontent.com/shubh123445/shubh123445/main/Shubham-Rawat-Resume.pdf) · [LeetCode](https://leetcode.com/u/shubh123445/)
 
 I build payment services with Java, Spring Boot and Kafka. My work focuses on keeping transactions consistent when messages arrive twice, reducing consumer lag and making slow APIs easier to diagnose.
 
