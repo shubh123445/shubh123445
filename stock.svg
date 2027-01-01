@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 245">
+<defs>
+<pattern id="grid" width="84" height="42" patternUnits="userSpaceOnUse"><path d="M0 21 42 0 84 21 42 42Z" fill="none" stroke="#c7c6ff" stroke-opacity=".14" stroke-width=".75"/></pattern>
+<linearGradient id="g" x2=".8" y2="1"><stop stop-color="#a39aff"/><stop offset=".5" stop-color="#6652ae"/><stop offset="1" stop-color="#4a3e85"/></linearGradient>
+<linearGradient id="r" x2="1" y2=".2"><stop stop-color="#282152"/><stop offset=".1" stop-color="#171336"/><stop offset="1" stop-color="#7f79d8"/></linearGradient>
+<linearGradient id="l" x2=".5" y2="1"><stop stop-color="#4e498f"/><stop offset=".16" stop-color="#2b2657"/><stop offset="1" stop-color="#8379fc"/></linearGradient>
+<g id="box" stroke="#dbcfff" stroke-width=".9" stroke-linejoin="round"><path fill="url(#l)" d="M-40 0 0 20V64L-40 44Z"/><path fill="url(#r)" d="M40 0 0 20V64L40 44Z"/><path fill="url(#g)" d="M-40 0 0-20 40 0 0 20Z"/><path fill="#dfd6ff" stroke="none" opacity=".73" d="M-24-8 16 12v13l8-4V8L-16-12Z"/><path d="m-33 35 13 6.5m-13-2.5 9 4.5" stroke-width="1.5"/></g>
+<filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="4"/></filter>
+<path id="trend" d="m94 135 88-51 64 3 69-44 50-4 64-25" fill="none"/>
+</defs>
+<rect width="550" height="245" fill="url(#grid)"/>
+<ellipse cx="273" cy="207" rx="166" ry="14" fill="#060718" filter="url(#glow)"/>
+<g transform="translate(0 20)" stroke="#9c97ff" stroke-width="1.7">
+<use href="#trend" filter="url(#glow)" stroke-width="4"/><use href="#trend"/>
+<g fill="#211c47"><circle cx="182" cy="84" r="4"/><circle cx="246" cy="87" r="4"/><circle cx="315" cy="43" r="4"/><circle cx="365" cy="39" r="4"/><circle cx="429" cy="14" r="4"/></g>
+</g>
+<use href="#box" x="177" y="148"/>
+<use href="#box" x="275" y="148"/><use href="#box" x="275" y="102"/>
+<use href="#box" x="373" y="148"/><use href="#box" x="373" y="102"/><use href="#box" x="373" y="56"/>
+</svg>
